@@ -1,4 +1,4 @@
-# Iowa-Liquor-Sales-Market-Share-2012-2014
+# Iowa Liquor Market Share 2024-2025: Where Fifth Generation Lost Share While Sazerac Gained
 
 I analyzed Iowa liquor sales from 2024 to 2025 to find which vendors lost the most sales share, compared against the vendor that gained the most and what drove the change. The analysis compares Fifth Generation Inc, the vendor with the biggest share loss, against Sazerac, the vendor with the biggest gain. It looks at the number of stores and cities served, liters sold per store, product mix, price per liter, and market share over time, to determine whether reach, volume per store, mix, or price explains the shift, and whether price adjustments are likely to help.
 
