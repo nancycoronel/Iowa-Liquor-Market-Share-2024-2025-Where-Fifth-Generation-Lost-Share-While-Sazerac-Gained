@@ -1,3 +1,26 @@
+--created a new table with all data in one across both years using UNION ALL
+SELECT *
+INTO dbo.liquor_sales
+FROM (
+    SELECT * FROM dbo.iowa_liquor_sales_2024_1261_rows_part_0001
+    UNION ALL
+    SELECT * FROM dbo.iowa_liquor_sales_2024_1261_rows_part_0002
+    UNION ALL
+    SELECT * FROM dbo.iowa_liquor_sales_2024_1261_rows_part_0003
+    UNION ALL
+    SELECT * FROM dbo.iowa_liquor_sales_2024_1261_rows_part_0004
+    UNION ALL
+    SELECT * FROM dbo.iowa_liquor_sales_2024_1261_rows_part_0005
+    UNION ALL
+    SELECT * FROM dbo.iowa_liquor_sales_2025_1262_rows_part_0001
+    UNION ALL
+    SELECT * FROM dbo.iowa_liquor_sales_2025_1262_rows_part_0002
+    UNION ALL
+    SELECT * FROM dbo.iowa_liquor_sales_2025_1262_rows_part_0003
+    UNION ALL
+    SELECT * FROM dbo.iowa_liquor_sales_2025_1262_rows_part_0004
+) AS combined;
+
 –KPIS
 SELECT  CAST(SUM(sales_dollars)/SUM(sales_liters) as decimal (10,2)) AS price_per_liter,
         COUNT(DISTINCT Category_Name) AS category,
