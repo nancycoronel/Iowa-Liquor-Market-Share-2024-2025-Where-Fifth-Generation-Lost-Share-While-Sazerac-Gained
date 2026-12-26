@@ -188,8 +188,8 @@ SELECT  vendor_name,
         SUM(sales_liters) AS total_liters
 FROM  dbo.liquor_sales
 WHERE  YEAR(ordered_on) IN (2024, 2025)
-AND   vendor_name IN (SAZERAC COMPANY  INC', 'FIFTH GENERATION INC')
-GROUP BY  vendor_name, YEAR(ordered_on)
+AND   vendor_name IN ('SAZERAC COMPANY  INC', 'FIFTH GENERATION INC')
+GROUP BY    vendor_name, YEAR(ordered_on)
 )
 SELECT  vendor_name,
         MAX(CASE WHEN sales_year = 2024 THEN store_count END) AS stores_2024,
