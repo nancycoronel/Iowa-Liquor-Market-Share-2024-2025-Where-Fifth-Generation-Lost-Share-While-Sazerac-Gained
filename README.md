@@ -68,7 +68,7 @@ The following sections explore these vendors and products along with their price
 
 # Price Change
 1. Price changes alone do not appear to explain changes in sales share, but price level may.
-   - Fifth Generation Inc | American Vodkas underperformed. It saw the worst drop in sales share (-28.37 pts in its category) with only a $0.11 increase in price per liter (bringing its price per liter to $19.07).
+   - Fifth Generation Inc | American Vodkas underperformed. It saw the worst drop in category sales share (-28.37 pts in its category) with only a $0.11 increase in price per liter (bringing its price per liter to $19.07).
    - Sazerac Co Inc gained share in several categories while raising prices, like American Schnapps (+6.84 pts of sales share with a $3.50 increase, bringing its price per liter to $37.94) and American Cordials (+4.28 pts with a $5.64 increase, bringing its price per liter to $57.36). This suggests that price increases did not hurt Sazerac's share in these categories.
    - Fifth Generation Inc American Vodkas is priced higher than Sazerac, sitting at $19 vs $7, so price level could explain part of its share loss, since Sazerac is priced lower and still saw the largest sales share increase. Further investigation is needed to identify other contributing factors.
 
@@ -76,7 +76,7 @@ The following sections explore these vendors and products along with their price
 
 <img width="590" height="562" alt="text chart iowa" src="https://github.com/user-attachments/assets/642a41d2-da5a-4569-8936-10c3f82e6750" />
 
-<img width="682" height="562" alt="price iowa" src="https://github.com/user-attachments/assets/66699fb3-c24a-44c4-b0b8-b2da85a6a320" />
+<img width="483" height="552" alt="american vodkas price" src="https://github.com/user-attachments/assets/741ac88e-8655-4e2c-beef-26266c2dc1ac" />
 
 # Product Mix
 1. Fifth Generation Inc sells in one category (American Vodkas) with 4 items, and its mix stayed about the same from 2024 to 2025, so product mix doesn't explain the share loss.
